@@ -12,4 +12,4 @@ tiktoken==0.14.0
 datasets==5.2.0
 
 # GPU telemetry in benchmark.py and train.py. Both fall back to torch memory stats without it.
-nvidia-ml-py==13.615.71
+nvidia-ml-py==13.620.70
